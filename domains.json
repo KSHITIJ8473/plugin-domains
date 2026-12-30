@@ -87,6 +87,8 @@
 
   "kdesa": "https://7movies.ws",
 
+  "livetgtv_playlist": "https://livetvbytg.lovable.app/api/public/playlist.m3u",
+
   "livetv_baseurl": "https://livetvbytg.lovable.app/api/public/playlist.m3u",
 
   "livetv_lora": "https://livetvbytg.lovable.app/api/public/playlist.m3u",
