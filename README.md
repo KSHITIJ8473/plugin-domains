@@ -1,2 +1,3 @@
 # plugin-domains
-Plugin domain routing config
+
+Site domains for CloudStream plugins. Edit `domains.json`, push, done.
